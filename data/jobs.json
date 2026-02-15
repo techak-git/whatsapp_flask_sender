@@ -1,0 +1,51 @@
+[
+  {
+    "id": "d892de79-06dd-455d-b452-4e597ec8480a",
+    "user_id": "7af38c0a-d8bd-46f3-90b6-5429b040616b",
+    "numbers": [
+      "917486058900",
+      "918347069050",
+      "919409030562"
+    ],
+    "caption": "Hello world",
+    "image_path": "E:\\github_repos\\whatsapp_flask_sender_clean\\whatsapp_flask_sender\\uploads\\5a94bf77-555a-40f8-ad66-4c87a642470b_Screenshot (1).png",
+    "status": "done",
+    "created_at": "2026-02-15 14:36:47",
+    "logs": [
+      {
+        "time": "2026-02-15 14:36:48",
+        "msg": "Picked by worker."
+      },
+      {
+        "time": "2026-02-15 14:36:48",
+        "msg": "Sending to 917486058900..."
+      },
+      {
+        "time": "2026-02-15 14:38:19",
+        "msg": "Sent to 917486058900 OK."
+      },
+      {
+        "time": "2026-02-15 14:38:23",
+        "msg": "Sending to 918347069050..."
+      },
+      {
+        "time": "2026-02-15 14:39:08",
+        "msg": "Sent to 918347069050 OK."
+      },
+      {
+        "time": "2026-02-15 14:39:12",
+        "msg": "Sending to 919409030562..."
+      },
+      {
+        "time": "2026-02-15 14:40:45",
+        "msg": "FAILED to 919409030562: Send click happened, but send completion was not confirmed. (debug screenshot: send_debug_1771146642.png)"
+      },
+      {
+        "time": "2026-02-15 14:40:49",
+        "msg": "Job completed."
+      }
+    ],
+    "started_at": "2026-02-15 14:36:48",
+    "finished_at": "2026-02-15 14:40:49"
+  }
+]

@@ -1,0 +1,20 @@
+2026/02/15-14:38:33.963 21ec Reusing MANIFEST E:\github_repos\whatsapp_flask_sender_clean\whatsapp_flask_sender\sessions\7af38c0a-d8bd-46f3-90b6-5429b040616b.profile\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/02/15-14:38:33.968 21ec Recovering log #164
+2026/02/15-14:38:34.017 21ec Reusing old log E:\github_repos\whatsapp_flask_sender_clean\whatsapp_flask_sender\sessions\7af38c0a-d8bd-46f3-90b6-5429b040616b.profile\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000164.log 
+2026/02/15-14:38:34.020 21ec Delete type=2 #160
+2026/02/15-14:38:34.028 21ec Delete type=2 #165
+2026/02/15-14:38:35.972 3074 Compacting 1@1 + 5@2 files
+2026/02/15-14:38:36.623 3074 Generated table #168@1: 57718 keys, 2234911 bytes
+2026/02/15-14:38:36.954 3074 Generated table #169@1: 19092 keys, 2168460 bytes
+2026/02/15-14:38:37.170 3074 Generated table #170@1: 1473 keys, 2144273 bytes
+2026/02/15-14:38:37.417 3074 Generated table #171@1: 536 keys, 2123687 bytes
+2026/02/15-14:38:38.134 3074 Generated table #172@1: 16375 keys, 2210050 bytes
+2026/02/15-14:38:38.323 3074 Generated table #173@1: 15619 keys, 573881 bytes
+2026/02/15-14:38:38.323 3074 Compacted 1@1 + 5@2 files => 11455262 bytes
+2026/02/15-14:38:38.343 3074 compacted to: files[ 0 0 10 0 0 0 0 ]
+2026/02/15-14:38:38.344 3074 Delete type=2 #154
+2026/02/15-14:38:38.345 3074 Delete type=2 #155
+2026/02/15-14:38:38.345 3074 Delete type=2 #161
+2026/02/15-14:38:38.349 3074 Delete type=2 #162
+2026/02/15-14:38:38.349 3074 Delete type=2 #163
+2026/02/15-14:38:38.349 3074 Delete type=2 #166
